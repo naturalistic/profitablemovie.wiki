@@ -1,1 +1,1 @@
-Home Page
+![movie gross by genre](https://cloud.githubusercontent.com/assets/7930976/26192804/28740b18-3c07-11e7-9ac8-d729ec83124d.png)
