@@ -10,6 +10,6 @@ When the executable is run without parameters it will begin hosting a website on
 
 ### Load Data Mode
 
-If the executable is called with the 'loaddata' parameter, it will attempt to load the movies CSV file into the Elastic Cluster specified in the 'config.json' file. The optional parameter 'overwrite' will delete any existing indexes with the same name. 
+If the executable is called with the 'loaddata' parameter, it will attempt to load the movies CSV file into the Elastic cluster specified in the [config file](https://github.com/naturalistic/profitablemovie/blob/master/config.json). The optional parameter 'overwrite' will delete any existing indexes with the same name. 
 
     ./profitablemovie -loaddata=movie_metadata.csv -overwrite
